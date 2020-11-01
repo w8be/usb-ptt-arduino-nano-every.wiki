@@ -1,16 +1,16 @@
-Welcome to the usb-ptt-arduino-nano-every wiki!
+## Welcome to the usb-ptt-arduino-nano-every wiki!
 
-The usb-ptt-arduino-every sketch is configured to work with Flex Radio Systems SmartCAT application.   It was initially developed by VE2OLM as an idea to have a  ptt switch embedded in a foot switch that could be used to trigger MOX on SmartSDR.  
+### The usb-ptt-arduino-every sketch is configured to work with Flex Radio Systems SmartCAT application.   It was initially developed by VE2OLM as an idea to have a  ptt switch embedded in a foot switch that could be used to trigger MOX on SmartSDR.  
 
-I have modified the sketch to use an ISR to detect 'high' or 'low' state of the PTT switch.  
+### I have modified the sketch to use an ISR to detect 'high' or 'low' state of the PTT switch.  
 
-A 1KOhm resistor is used as a pullup resistor from the 3.3v pin to the D2 pin.   This pin will connect to the normally open switch on your switch.  Wire the ground pin on the Nano to the ground or common terminal on your switch
+### A 1KOhm resistor is used as a pullup resistor from the 3.3v pin to the D2 pin.   This pin will connect to the normally open switch on your switch.  Wire the ground pin on the Nano to the ground or common terminal on your switch
 
-Compile the sketch and load into the Nano. Note the comm port.  This will be the port your Nano communicates to the pc with. 
+### Compile the sketch and load into the Nano. Note the comm port.  This will be the port your Nano communicates to the pc with. 
 
-Create a new CAT port on SmartCAT.    Use the same port you used to load the sketch with.  
+### Create a new CAT port on SmartCAT.    Use the same port you used to load the sketch with.  
 
-Use the log function on SmartCAT comm port to see radio > foot switch interaction. 
+### Use the log function on SmartCAT comm port to see radio > foot switch interaction. 
 
 I have added a DAX Off template that you can use if you want to send the DAX Off command in order to force DAX to an off state.  
 
