@@ -12,6 +12,6 @@
 
 ### Use the log function on SmartCAT comm port to see radio > foot switch interaction. 
 
-### I have added a DAX Off template that you can use if you want to send the DAX Off command in order to force DAX to an off state.  
+### See Readme for more information
 
 
