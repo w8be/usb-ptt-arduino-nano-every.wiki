@@ -16,6 +16,4 @@
 
 ### See Readme for more information
 
-![Arduino Nano Every](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/usbpttarduinonanoevery2%20(1).jpg?raw=true)
-
-![Arduino Nano Every in Foot Switch](https://raw.githubusercontent.com/w8be/usb-ptt-arduino-nano-every/refs/heads/main/usbpttarduinonanoevery1.webp)
+![](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/footswitchsmall.jpg?raw=true)
