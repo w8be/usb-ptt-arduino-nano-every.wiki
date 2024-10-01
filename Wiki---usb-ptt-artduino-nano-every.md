@@ -11,7 +11,7 @@
 ### Create a new CAT port on SmartCAT.    Use the same port you used to load the sketch with.  
 ![](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/usbptt1.jpg?raw=true)
 
-### Use the log function on SmartCAT comm port to see radio > foot switch interaction. 
+### Use the log function on SmartCAT comm port to see radio / foot switch communication. 
 
 ### See [ReadMe](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/README.md) for more information
 
