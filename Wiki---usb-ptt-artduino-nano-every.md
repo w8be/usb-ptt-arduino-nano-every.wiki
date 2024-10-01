@@ -15,3 +15,4 @@
 ### See Readme for more information
 
 
+![Arduino Nano Every in Foot Switch](https://raw.githubusercontent.com/w8be/usb-ptt-arduino-nano-every/refs/heads/main/usbpttarduinonanoevery1.webp)
