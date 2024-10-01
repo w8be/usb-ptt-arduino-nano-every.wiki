@@ -1,5 +1,7 @@
 ## Welcome to the usb-ptt-arduino-nano-every wiki!
 
+![](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/NanoEvery.jpg?raw=true)
+
 ### The usb-ptt-arduino-every sketch is configured to work with Flex Radio Systems SmartCAT application.   It was initially developed by VE2OLM as an idea to have a  ptt switch embedded in a foot switch that could be used to trigger MOX on SmartSDR.  
 
 ### I have modified the sketch to use an ISR to detect 'high' or 'low' state of the PTT switch.  
