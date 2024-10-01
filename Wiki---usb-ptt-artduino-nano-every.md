@@ -15,6 +15,6 @@
 
 ### Use the log function on SmartCAT comm port to see radio > foot switch interaction. 
 
-### See Readme for more information
+### See [ReadMe](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/README.md)for more information
 
 ![](https://github.com/w8be/usb-ptt-arduino-nano-every/blob/main/footswitchsmall.jpg?raw=true)
