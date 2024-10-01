@@ -4,7 +4,7 @@
 
 ### I have modified the sketch to use an ISR to detect 'high' or 'low' state of the PTT switch.  
 
-### A 1KOhm resistor is used as a pullup resistor from the 3.3v pin to the D2 pin.   This pin will connect to the normally open switch on your switch.  Wire the ground pin on the Nano to the ground or common terminal on your switch
+### A 1K Ohm resistor is used as a pullup resistor from the 3.3v pin to the D2 pin.   This pin will connect to the normally open switch on your switch.  Wire the ground pin on the Nano to the ground or common terminal on your switch
 
 ### Compile the sketch and load into the Nano. Note the comm port.  This will be the port your Nano communicates to the pc with. 
 
